@@ -1,1 +1,47 @@
-# odin-sign-up-form
+# Odin Sign-up Form
+
+A desktop sign-up page for a fictional service, built for The Odin Project’s Intermediate HTML and CSS course. The page pairs a fern photo and Odin wordmark with an account form. [Project assignment](https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-sign-up-form)
+
+## GitHub Pages
+
+[Open the sign-up form](https://gregwrightbjj.github.io/odin-sign-up-form/)
+
+This is the project’s GitHub Pages address. If you see GitHub’s 404 page, check **Settings → Pages** for the repository’s publishing settings and deployment status.
+
+## What the project demonstrates
+
+- **Layout.** Flexbox places the photo panel beside the form. CSS Grid aligns the six fields in two columns. The logo sits on a translucent strip, and the photo credit is positioned at the bottom of the image panel.
+- **Accessible form structure.** Every field has a visible label connected to it through matching `for` and `id` values. The email, telephone, and password types give the browser context for keyboard, autocomplete, and input behavior.
+- **Browser validation.** The name, email, and password fields are required. Phone is optional. Each password field has an eight-character minimum. The focused field has a blue border and subtle shadow, and `:user-invalid` gives an invalid password field a red border after interaction.
+- **Demo submission.** Once the browser checks pass, a small script keeps the user on the page and shows a confirmation message. The demo has no account service or data storage. The password fields are checked individually.
+
+## Run it locally
+
+Open `index.html` in a browser. From the repository folder in WSL, you can open it in your Windows browser with:
+
+```bash
+# Convert the WSL file path to a Windows path, then open it.
+explorer.exe "$(wslpath -w "$PWD/index.html")"
+```
+
+| Try this | Expected result |
+| --- | --- |
+| Click the **Email** label, then press **Tab**. | The label focuses its input and the blue focus style follows you through the form. |
+| Try to submit with required fields empty or use `maya` as the email. | The browser identifies a field that needs fixing. |
+| Try a password shorter than eight characters, then correct it. | The invalid password border appears after interaction and clears when the field passes its check. |
+| Use test values that satisfy all requirements. | The page displays a browser-check confirmation. |
+
+## Project files
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | Page structure, form controls, and the demo submit handler. |
+| `style.css` | Layout, typography, and focus and validation styles. |
+| `images/background.jpg` | The photo used in the sidebar. |
+| `images/odin-lined.png` | The Odin logo used on the photo overlay. |
+
+## Credits
+
+- Fern photograph by [Halie West on Unsplash](https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA).
+- Odin logo and reference design from [The Odin Project](https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-sign-up-form).
+- [Cinzel](https://fonts.google.com/specimen/Cinzel) from Google Fonts, with Georgia and a generic serif as fallbacks.

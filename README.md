@@ -10,6 +10,9 @@ This is the project’s GitHub Pages address. If you see GitHub’s 404 page, ch
 
 ## What the project demonstrates
 
+Follow the **Email** field. Clicking its label focuses the input because the label’s `for` matches the input’s `id`. The browser uses `type="email"` to decide what a valid entry looks like. Try `maya`, then `maya@example.com`. The second value passes the field’s format check. The demo displays confirmation only after all required fields pass their checks.
+
+
 - **Layout.** Flexbox places the photo panel beside the form. CSS Grid aligns the six fields in two columns. The logo sits on a translucent strip, and the photo credit is positioned at the bottom of the image panel.
 - **Accessible form structure.** Every field has a visible label connected to it through matching `for` and `id` values. The email, telephone, and password types give the browser context for keyboard, autocomplete, and input behavior.
 - **Browser validation.** The name, email, and password fields are required. Phone is optional. Each password field has an eight-character minimum. The focused field has a blue border and subtle shadow, and `:user-invalid` gives an invalid password field a red border after interaction.

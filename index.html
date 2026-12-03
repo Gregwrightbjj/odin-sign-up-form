@@ -6,18 +6,114 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Odin Sign-up Form</title>
 
-    <!-- Load Cinzel for the logo text and display a fallback while the font downloads. -->
+    <!-- Load Cinzel for the ODIN wordmark. display=swap lets fallback text
+       appear immediately while the browser downloads the font. -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap">
 
-    <!-- Load style.css from the same folder as this HTML file. -->
+    <!-- Load this project's CSS from the same folder as index.html. -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <main>
-        <!-- This temporary heading gives us something to test in the browser. -->
-        <h1>Sign-up Form</h1>
+    <main class="page-layout">
+        <!-- CSS gives this side panel its background photo. -->
+        <aside class="image-panel" aria-label="Odin branding">
+            <div class="logo-strip">
+                <!-- The text beside the image already says ODIN.
+             Empty alt text lets assistive technology skip the duplicate. -->
+                <img class="logo" src="images/odin-lined.png" alt="">
+                <span class="wordmark">ODIN</span>
+            </div>
+
+            <p class="photo-credit">
+                Photo by <a href="https://unsplash.com/@haliewestphoto">Halie West</a>
+                on <a href="https://unsplash.com/photos/25xggax4bSA">Unsplash</a>
+            </p>
+        </aside>
+
+        <section class="signup-panel" aria-labelledby="page-title">
+            <header class="intro">
+                <h1 id="page-title">Create your account</h1>
+                <p>Join a fictional service for people learning to build for the web.</p>
+                <p>Fill out the form below to try the sign-up experience.</p>
+            </header>
+
+            <!-- Keep the fields and submit button inside the same form so the
+           browser checks those fields when Create Account is pressed. -->
+            <form id="signup-form" method="post">
+                <div class="form-card">
+                    <h2>Let’s get started</h2>
+                    <p>All fields are required except phone number.</p>
+
+                    <!-- Each field contains a label and its input. CSS puts two
+               fields in each row by giving the parent a two-column grid. -->
+                    <div class="fields">
+                        <div class="field">
+                            <!-- for matches id, so clicking the label focuses this input.
+                   name identifies this value in a real form submission. -->
+                            <label for="first-name">First name</label>
+                            <input id="first-name" name="first_name" type="text" autocomplete="given-name" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="last-name">Last name</label>
+                            <input id="last-name" name="last_name" type="text" autocomplete="family-name" required>
+                        </div>
+
+                        <div class="field">
+                            <!-- type="email" lets the browser check the basic format. -->
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" autocomplete="email" required>
+                        </div>
+
+                        <div class="field">
+                            <!-- tel can show a phone-friendly keyboard. Phone numbers
+                   can contain + signs and leading zeros, so use tel here. -->
+                            <label for="phone">Phone number (optional)</label>
+                            <input id="phone" name="phone" type="tel" autocomplete="tel">
+                        </div>
+
+                        <div class="field">
+                            <!-- required rejects an empty value. minlength rejects a
+                   password shorter than eight characters. -->
+                            <label for="password">Password</label>
+                            <input id="password" name="password" type="password" autocomplete="new-password"
+                                minlength="8" required aria-describedby="password-hint">
+                        </div>
+
+                        <div class="field">
+                            <!-- The browser checks this field's length separately.
+                   Matching the two values is a later Odin lesson. -->
+                            <label for="confirm-password">Confirm password</label>
+                            <input id="confirm-password" name="confirm_password" type="password"
+                                autocomplete="new-password" minlength="8" required aria-describedby="password-hint">
+                        </div>
+                    </div>
+
+                    <!-- Both password fields point to this shared explanation. -->
+                    <p id="password-hint">Use at least 8 characters in each password field.</p>
+                </div>
+
+                <div class="account-actions">
+                    <button type="submit">Create Account</button>
+                    <p>Already have an account? <a href="#demo-note">Log in</a></p>
+                    <p id="demo-note" role="status">This practice page doesn’t create accounts.</p>
+                </div>
+            </form>
+        </section>
     </main>
+
+    <script>
+        const form = document.querySelector("#signup-form");
+        const demoNote = document.querySelector("#demo-note");
+
+        // The browser checks the HTML rules before it fires submit.
+        // When those checks pass, keep the demo on the page and send no data.
+        form.addEventListener("submit", (event) => {
+            event.preventDefault();
+            demoNote.textContent = "All fields passed the browser checks.";
+        });
+    </script>
 </body>
 
 </html>

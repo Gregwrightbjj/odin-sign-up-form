@@ -23,7 +23,8 @@ Follow the **Email** field. Clicking its label focuses the input because the lab
 Open `index.html` in a browser. From the repository folder in WSL, you can open it in your Windows browser with:
 
 ```bash
-# Convert the WSL file path to a Windows path, then open it.
+# Open the form in Windows. Expect the fern panel and six form fields.
+# Click the Email label and check that the cursor moves into its input.
 explorer.exe "$(wslpath -w "$PWD/index.html")"
 ```
 

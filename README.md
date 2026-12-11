@@ -2,6 +2,10 @@
 
 A desktop sign-up page for a fictional service, built for The Odin Project’s Intermediate HTML and CSS course. The page pairs a fern photo and Odin wordmark with an account form. [Project assignment](https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-sign-up-form)
 
+## Visual walkthrough
+
+Match the photo panel, three pairs of fields, and Create Account button to the layout sketch. [Open the project walkthrough](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-sign-up-form.md)
+
 ## GitHub Pages
 
 [Open the sign-up form](https://gregwrightbjj.github.io/odin-sign-up-form/)

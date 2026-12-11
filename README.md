@@ -1,16 +1,16 @@
 # Odin Sign-up Form
 
-A desktop sign-up page for a fictional service, built for The Odin Project’s Intermediate HTML and CSS course. The page pairs a fern photo and Odin wordmark with an account form. [Project assignment](https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-sign-up-form)
+A sign-up page for a fictional service, built for The Odin Project’s Intermediate HTML and CSS course. The page pairs a fern photo and Odin wordmark with an account form. [Project assignment](https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-sign-up-form)
 
 ## Visual walkthrough
 
-| Layout sketch | Finished page |
+| Desktop · 1120px wide | Phone · 390px viewport |
 | --- | --- |
-| ![Layout sketch showing the photo panel beside the field rows](docs/screenshots/sign-up-form-layout.svg) | ![Finished account form with the fern panel and six inputs](docs/screenshots/sign-up-form-browser.png) |
+| ![Desktop form with the fern beside the form and two columns of fields](docs/screenshots/sign-up-form-browser.png) | ![Full phone page with the fern above the form and one field per row](docs/screenshots/sign-up-form-phone-browser.png) |
 
-**How to read it.** Match the left photo panel and the rows of fields across both views. Find the button below the fields in the finished page.
+**How to read it.** First find the fern and the First name and Last name fields. On desktop, the fern is beside the form and the fields share a row. On the phone, the fern becomes a banner and the fields stack. Scroll through the phone layout to reach **Create Account**. The same six fields and button work in both views.
 
-Match the photo panel, three pairs of fields, and Create Account button to the layout sketch. [Open the project walkthrough](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-sign-up-form.md)
+[See the original layout sketch](docs/screenshots/sign-up-form-layout.svg) · [Open the full project walkthrough](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-sign-up-form.md)
 
 ## GitHub Pages
 
@@ -23,7 +23,7 @@ This is the project’s GitHub Pages address. If you see GitHub’s 404 page, ch
 Follow the **Email** field. Clicking its label focuses the input because the label’s `for` matches the input’s `id`. The browser uses `type="email"` to decide what a valid entry looks like. Try `maya`, then `maya@example.com`. The second value passes the field’s format check. The demo displays confirmation only after all required fields pass their checks.
 
 
-- **Layout.** Flexbox places the photo panel beside the form. CSS Grid aligns the six fields in two columns. The logo sits on a translucent strip, and the photo credit is positioned at the bottom of the image panel.
+- **Layout.** Flexbox places the photo panel beside the form. CSS Grid aligns the six fields in two columns on desktop. At `44rem` wide or less, a media query puts the photo above the form and changes the field grid to one column. The logo sits on a translucent strip, and the photo credit is positioned at the bottom of the image panel.
 - **Accessible form structure.** Every field has a visible label connected to it through matching `for` and `id` values. The email, telephone, and password types give the browser context for keyboard, autocomplete, and input behavior.
 - **Browser validation.** The name, email, and password fields are required. Phone is optional. Each password field has an eight-character minimum. The focused field has a blue border and subtle shadow, and `:user-invalid` gives an invalid password field a red border after interaction.
 - **Demo submission.** Once the browser checks pass, a small script keeps the user on the page and shows a confirmation message. The demo has no account service or data storage. The password fields are checked individually.

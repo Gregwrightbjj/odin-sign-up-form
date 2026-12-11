@@ -187,3 +187,27 @@ button {
     color: #4b5563;
     font-size: 0.875rem;
 }
+
+@media (max-width: 44rem) {
+    :root {
+        /* Give the fields more room on narrow screens. */
+        --section-padding: 1.25rem;
+    }
+
+    .page-layout {
+        /* Stack the photo above the form when both cannot fit side by side. */
+        flex-direction: column;
+    }
+
+    .image-panel {
+        /* The desktop percentage now measures height. Use a banner height instead. */
+        flex: none;
+        min-height: 13rem;
+        padding-top: 3rem;
+    }
+
+    .fields {
+        /* Use one full-width field on each row. */
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

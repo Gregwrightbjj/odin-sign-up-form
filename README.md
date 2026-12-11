@@ -4,6 +4,12 @@ A desktop sign-up page for a fictional service, built for The Odin Project’s I
 
 ## Visual walkthrough
 
+| Layout sketch | Finished page |
+| --- | --- |
+| ![Layout sketch showing the photo panel beside the field rows](docs/screenshots/sign-up-form-layout.svg) | ![Finished account form with the fern panel and six inputs](docs/screenshots/sign-up-form-browser.png) |
+
+**How to read it.** Match the left photo panel and the rows of fields across both views. Find the button below the fields in the finished page.
+
 Match the photo panel, three pairs of fields, and Create Account button to the layout sketch. [Open the project walkthrough](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-sign-up-form.md)
 
 ## GitHub Pages

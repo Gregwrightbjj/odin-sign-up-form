@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="302" viewBox="0 0 620 302" role="img" aria-labelledby="title desc">
+  <title id="title">Sign-up form layout</title>
+  <desc id="desc">The photo, Odin logo, and credit are on the left. The introduction and fields are on the right.</desc>
+  <style>
+    text { font: 16px system-ui, sans-serif; fill: #14253e; }
+    .strong { font-weight: 700; }
+    .canvas { fill: #f8fafc; } .panel { fill: #fff; stroke: #8c9db3; }
+    .accent { fill: #dbeafe; stroke: #5278aa; } .warm { fill: #fef1cf; stroke: #aa7627; }
+    .soft { fill: #e8eef5; stroke: #8c9db3; } line { stroke: #546981; stroke-width: 1.5; }
+  </style>
+  <rect x="0" y="0" width="620" height="302" rx="12" class="canvas" />
+  <text x="24" y="34" class="strong">Sign-up form layout</text>
+  <rect x="24" y="53" width="197" height="225" rx="8" class="soft" />
+  <rect x="231" y="53" width="365" height="225" rx="8" class="panel" />
+  <text x="122" y="83" text-anchor="middle" class="strong">Photo panel</text>
+  <rect x="36" y="118" width="173" height="42" rx="8" class="accent" />
+  <text x="122" y="145" text-anchor="middle">Odin logo</text>
+  <text x="122" y="253" text-anchor="middle">Photo credit</text>
+  <text x="248" y="82" class="strong">Introduction</text>
+  <line x1="247" y1="94" x2="580" y2="94" />
+  <rect x="248" y="107" width="158" height="30" rx="8" class="soft" />
+  <text x="260" y="128">First name</text>
+  <rect x="416" y="107" width="158" height="30" rx="8" class="soft" />
+  <text x="428" y="128">Last name</text>
+  <rect x="248" y="145" width="158" height="30" rx="8" class="soft" />
+  <text x="260" y="166">Email</text>
+  <rect x="416" y="145" width="158" height="30" rx="8" class="soft" />
+  <text x="428" y="166">Phone</text>
+  <rect x="248" y="183" width="158" height="30" rx="8" class="soft" />
+  <text x="260" y="204">Password</text>
+  <rect x="416" y="183" width="158" height="30" rx="8" class="soft" />
+  <text x="428" y="204">Confirm</text>
+  <rect x="248" y="232" width="156" height="30" rx="8" class="accent" />
+  <text x="326" y="253" text-anchor="middle" class="strong">Create Account</text>
+  <text x="423" y="253">Log in</text>
+</svg>

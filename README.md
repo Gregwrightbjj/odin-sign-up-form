@@ -1,4 +1,4 @@
-# Odin Sign-up Form
+# Project 06 · Odin Sign-up Form
 
 A sign-up page for a fictional service, built for The Odin Project’s Intermediate HTML and CSS course. The page pairs a fern photo and Odin wordmark with an account form. [Project assignment](https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-sign-up-form)
 

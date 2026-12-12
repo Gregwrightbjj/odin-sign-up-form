@@ -47,6 +47,8 @@ explorer.exe "$(wslpath -w "$PWD/index.html")"
 | Try a password shorter than eight characters, then correct it. | The invalid password border appears after interaction and clears when the field passes its check. |
 | Use test values that satisfy all requirements. | The page displays a browser-check confirmation. |
 
+**Try one complete submission.** Enter `Maya` as the first name, `Chen` as the last name, and `maya@example.com` as the email. Leave Phone blank. Enter `Practice123` in both password boxes and click **Create Account**. Look below **Create Account** for **All fields passed the browser checks.** This confirms the optional field can stay empty while the required fields pass. Use sample values for this demo.
+
 ## If you get stuck
 
 | What you see | What it means | What to check first |

@@ -12,6 +12,8 @@ A practice sign-up page for a fictional service, built for The Odin Project’s 
 
 [See the original layout sketch](docs/screenshots/sign-up-form-layout.svg) · [Open the full project walkthrough](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-sign-up-form.md)
 
+**What you just did.** You checked one form at two sizes. The browser places fields in pairs at desktop width and stacks them at phone width. The stack gives each field room while keeping the same information and button within reach.
+
 ## GitHub Pages
 
 [Open the sign-up form](https://gregwrightbjj.github.io/odin-sign-up-form/)
@@ -44,6 +46,15 @@ explorer.exe "$(wslpath -w "$PWD/index.html")"
 | Try to submit with required fields empty or use `maya` as the email. | The browser identifies a field that needs fixing. |
 | Try a password shorter than eight characters, then correct it. | The invalid password border appears after interaction and clears when the field passes its check. |
 | Use test values that satisfy all requirements. | The page displays a browser-check confirmation. |
+
+## If you get stuck
+
+| What you see | What it means | What to check first |
+| --- | --- | --- |
+| Clicking **Email** leaves the cursor where it was. | The label may not be connected to the email input. | In the HTML, compare the label's `for="email"` with the input's `id="email"`. |
+| The fields are still squeezed into pairs at 390 pixels. | The layout may still be using its desktop column rules. | Set Chrome's device width to **390px**, then inspect the field grid and check which media query is active. |
+
+**How to read it.** Watch the label you click and the field the browser points to. Those two checks tell you whether the label and validation rules help a person use the form.
 
 ## Project files
 

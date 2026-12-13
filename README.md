@@ -30,6 +30,8 @@ Follow the **Email** field. Clicking its label focuses the input because the lab
 - **Browser validation.** The name, email, and password fields are required. Phone is optional. Each password field has an eight-character minimum. The focused field has a blue border and subtle shadow, and `:user-invalid` gives an invalid password field a red border after interaction.
 - **Demo submission.** Once the browser checks pass, a small script keeps the user on the page and shows a confirmation message. The demo has no account service or data storage. The password fields are checked individually.
 
+**What Odin expects the browser to check.** Try `maya` in Email. The browser checks that field’s format because it says `type="email"` in the HTML. A password can pass the length rule by itself. Whether the two passwords match is a different question that needs JavaScript, which Odin teaches later. The goal for this assignment is individual field checks and the desktop design. The phone layout in this saved build is extra practice.
+
 ## Run it locally
 
 Open `index.html` in a browser. From the repository folder in WSL, you can open it in your Windows browser with:
@@ -40,6 +42,8 @@ Open `index.html` in a browser. From the repository folder in WSL, you can open 
 explorer.exe "$(wslpath -w "$PWD/index.html")"
 ```
 
+**What these commands do.** WSL translates the HTML file’s path. Windows opens the file in the associated browser.
+
 | Try this | Expected result |
 | --- | --- |
 | Click the **Email** label, then press **Tab**. | The label focuses its input and the blue focus style follows you through the form. |
@@ -48,6 +52,8 @@ explorer.exe "$(wslpath -w "$PWD/index.html")"
 | Use test values that satisfy all requirements. | The page displays a browser-check confirmation. |
 
 **Try one complete submission.** Enter `Maya` as the first name, `Chen` as the last name, and `maya@example.com` as the email. Leave Phone blank. Enter `Practice123` in both password boxes and click **Create Account**. Look below **Create Account** for **All fields passed the browser checks.** This confirms the optional field can stay empty while the required fields pass. Use sample values for this demo.
+
+**Follow one example.** Click the **Email** label. HTML connects it to the input because `for="email"` matches `id="email"`. Now enter `maya` and try to submit. The label already did its job by focusing the field. The format check is a separate job done by the browser because the input has `type="email"`.
 
 ## If you get stuck
 

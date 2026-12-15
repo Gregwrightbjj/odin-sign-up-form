@@ -78,3 +78,7 @@ explorer.exe "$(wslpath -w "$PWD/index.html")"
 - Fern photograph by [Halie West on Unsplash](https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA).
 - Odin logo and reference design from [The Odin Project](https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-sign-up-form).
 - [Cinzel](https://fonts.google.com/specimen/Cinzel) from Google Fonts, with Georgia and a generic serif as fallbacks.
+
+## What you just did
+
+You built a form whose labels help people find the right fields and whose HTML rules help the browser catch bad entries. Clicking **Email** moves the cursor into that field. Trying to submit a short password shows the browser’s check, and resizing to phone width shows the same form stacking to fit.
